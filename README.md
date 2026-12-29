@@ -64,17 +64,25 @@ I'm a Full-Stack Web Developer passionate about building functional, visually en
       <h3>01. FrameDrop — Universal Video Toolkit</h3>
       <p>A web-based video downloading toolkit designed with a modern interface and backend processing architecture.</p>
       <p><b>Tech:</b> React.js · Vite · SCSS · Python · FastAPI · yt-dlp · FFmpeg</p>
-      <a href="https://github.com/ayanvanani07/frameDrop">
-        <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="FrameDrop Repo" />
-      </a>
+      <p>
+        <a href="https://github.com/ayanvanani07/frameDrop">
+          <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="FrameDrop Repo" />
+        </a>
+        <img src="https://img.shields.io/github/last-commit/ayanvanani07/frameDrop?style=flat-square&color=111111&labelColor=0d1117&label=updated" alt="FrameDrop Last Commit" />
+        <img src="https://img.shields.io/github/stars/ayanvanani07/frameDrop?style=flat-square&color=111111&labelColor=0d1117" alt="FrameDrop Stars" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>02. CKP Canteen Management System</h3>
       <p>Campus dining platform featuring digital wallet functionality, cart-based ordering, department delivery workflows, and admin management.</p>
       <p><b>Tech:</b> HTML · CSS · JavaScript · PHP · MySQL · AJAX · Bootstrap 5</p>
-      <a href="https://github.com/ayanvanani07/ckp-canteen-main">
-        <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="CKP Canteen Repo" />
-      </a>
+      <p>
+        <a href="https://github.com/ayanvanani07/ckp-canteen-main">
+          <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="CKP Canteen Repo" />
+        </a>
+        <img src="https://img.shields.io/github/last-commit/ayanvanani07/ckp-canteen-main?style=flat-square&color=111111&labelColor=0d1117&label=updated" alt="CKP Canteen Last Commit" />
+        <img src="https://img.shields.io/github/stars/ayanvanani07/ckp-canteen-main?style=flat-square&color=111111&labelColor=0d1117" alt="CKP Canteen Stars" />
+      </p>
     </td>
   </tr>
   <tr>
@@ -96,17 +104,25 @@ I'm a Full-Stack Web Developer passionate about building functional, visually en
       <h3>05. DateCalc — Date & Time Utility</h3>
       <p>A modern date calculation utility featuring a minimalist interface and smooth, responsive user experience.</p>
       <p><b>Tech:</b> React.js · JavaScript · SCSS</p>
-      <a href="https://github.com/ayanvanani07/dateCalc">
-        <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="DateCalc Repo" />
-      </a>
+      <p>
+        <a href="https://github.com/ayanvanani07/dateCalc">
+          <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="DateCalc Repo" />
+        </a>
+        <img src="https://img.shields.io/github/last-commit/ayanvanani07/dateCalc?style=flat-square&color=111111&labelColor=0d1117&label=updated" alt="DateCalc Last Commit" />
+        <img src="https://img.shields.io/github/stars/ayanvanani07/dateCalc?style=flat-square&color=111111&labelColor=0d1117" alt="DateCalc Stars" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>06. ColorKit — Color Utility</h3>
       <p>A web-based color utility focused on palette exploration with a clean, practical interface for designers and developers.</p>
       <p><b>Tech:</b> React.js · JavaScript · SCSS</p>
-      <a href="https://github.com/ayanvanani07/colorkit">
-        <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="ColorKit Repo" />
-      </a>
+      <p>
+        <a href="https://github.com/ayanvanani07/colorkit">
+          <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="ColorKit Repo" />
+        </a>
+        <img src="https://img.shields.io/github/last-commit/ayanvanani07/colorkit?style=flat-square&color=111111&labelColor=0d1117&label=updated" alt="ColorKit Last Commit" />
+        <img src="https://img.shields.io/github/stars/ayanvanani07/colorkit?style=flat-square&color=111111&labelColor=0d1117" alt="ColorKit Stars" />
+      </p>
     </td>
   </tr>
 </table>
@@ -123,6 +139,14 @@ I'm a Full-Stack Web Developer passionate about building functional, visually en
 - Handled frontend-to-backend integration, API communication, and database workflows.
 
 **Stack:** `React.js` `Vite` `Tailwind CSS` `Node.js` `MongoDB` `Axios`
+
+---
+
+## ⚡ Recent Activity
+
+<!-- ACTIVITY:START -->
+*Waiting for first automated sync...*
+<!-- ACTIVITY:END -->
 
 ---
 
