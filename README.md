@@ -5,28 +5,31 @@
 
 <div align="center">
 
-# Hi, I'm Ayan Vanani 👋
+<a href="https://ayanvanani.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg" />
+    <img alt="Ayan Vanani — Full-Stack Developer" src=".github/assets/banner-dark.svg" width="100%" />
+  </picture>
+</a>
 
-### Full-Stack Developer • React.js • UI/UX • Creative Web Experiences
-
-*Building modern, responsive, and interactive digital experiences.*
+<br />
+<br />
 
 <p>
-  <a href="https://github.com/ayanvanani07">
-    <img src="https://img.shields.io/badge/GitHub-ayanvanani07-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://ayanvanani.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-ayanvanani.vercel.app-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/ayan-vanani-fullstack-developer">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <a href="https://github.com/ayanvanani07">
+    <img src="https://img.shields.io/badge/GitHub-ayanvanani07-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:ayenvananid@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ayenvananid%40gmail.com-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
-📍 **Surat, Gujarat, India**
 
 </div>
 
@@ -34,25 +37,27 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full-Stack Web Developer passionate about building functional, visually engaging, and user-friendly web applications. I enjoy combining frontend engineering, backend architecture, and creative technologies to turn ideas into practical digital products.
+I'm a **Full-Stack Web Developer** based in **Surat, Gujarat, India**, focused on building fast, interactive, and well-crafted web applications that bridge solid backend engineering with refined frontend UX.
 
-- 🎓 **Education:** Bachelor of Computer Applications (BCA) graduate
+- 🎓 **Education:** Bachelor of Computer Applications (BCA) graduate — *Veer Narmad South Gujarat University (VNSGU)*
 - 💼 **Experience:** Completed a 14-week Full-Stack Developer Internship at **RejoiceHub LLP**
-- ⚛️ **Core Focus:** React.js, JavaScript, and modern frontend architecture
-- 🎨 **Design & Motion:** Minimalist UI/UX, interaction design, and GSAP animations
-- 🌐 **Exploring:** Interactive 3D web experiences with Three.js and scalable REST APIs
+- ⚛️ **Core Focus:** React.js, TypeScript, modern frontend architecture, and Python/Node.js APIs
+- 🎨 **Design & Motion:** Minimalist UI/UX engineering, interaction design, and **GSAP** animation systems
+- 🌐 **Exploring:** Local-first developer tooling, desktop + web apps with Electron/FastAPI, and **Three.js** 3D experiences
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
+| Domain | Technologies |
 | :--- | :--- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,sass,js,react,tailwind,bootstrap&theme=dark" alt="Frontend Skills" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,php,python&theme=dark" alt="Backend Skills" /> |
-| **Databases & BaaS** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,firebase&theme=dark" alt="Database Skills" /> |
-| **Creative & 3D** | <img src="https://skillicons.dev/icons?i=threejs,blender&theme=dark" alt="Creative Skills" /> &nbsp; <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=111111" height="40" alt="GSAP" /> |
-| **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,postman,docker,vercel&theme=dark" alt="Tools" /> |
+| **Frontend & UI** | <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,angular,tailwind,bootstrap&theme=dark" alt="Frontend Skills" /> |
+| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,php&theme=dark" alt="Backend Skills" /> |
+| **Databases & BaaS** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,supabase,firebase&theme=dark" alt="Database Skills" /> |
+| **Creative, 3D & Desktop** | <img src="https://skillicons.dev/icons?i=threejs,blender,electron&theme=dark" alt="Creative & Desktop Skills" /> |
+| **Tooling & Deployment** | <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,postman,docker,vercel&theme=dark" alt="Tools & DevOps" /> |
+
+> **Motion & Interaction:** Also working extensively with **GSAP** & **ScrollTrigger** for timeline-driven interfaces.
 
 ---
 
@@ -61,67 +66,74 @@ I'm a Full-Stack Web Developer passionate about building functional, visually en
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01. FrameDrop — Universal Video Toolkit</h3>
-      <p>A web-based video downloading toolkit designed with a modern interface and backend processing architecture.</p>
-      <p><b>Tech:</b> React.js · Vite · SCSS · Python · FastAPI · yt-dlp · FFmpeg</p>
+      <h3>01. DevStation — Developer Command Center</h3>
+      <p>Local-first developer workspace unifying projects, interactive ConPTY terminals, local servers, Git workflows, API testing, and database inspection.</p>
+      <p><b>Stack:</b> Electron · React · Vite · Python · FastAPI · SQLite</p>
       <p>
-        <a href="https://github.com/ayanvanani07/frameDrop">
-          <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="FrameDrop Repo" />
+        <a href="https://github.com/ayanvanani07/DevStation">
+          <img src="https://img.shields.io/badge/GitHub-Repository-111111?style=flat-square&logo=github&logoColor=white" alt="DevStation Repo" />
         </a>
-        <img src="https://img.shields.io/github/last-commit/ayanvanani07/frameDrop?style=flat-square&color=111111&labelColor=0d1117&label=updated" alt="FrameDrop Last Commit" />
-        <img src="https://img.shields.io/github/stars/ayanvanani07/frameDrop?style=flat-square&color=111111&labelColor=0d1117" alt="FrameDrop Stars" />
+        <a href="https://dev-station-jxz8.vercel.app">
+          <img src="https://img.shields.io/badge/Live-Web_UI-1a7f37?style=flat-square&logo=vercel&logoColor=white" alt="DevStation Live" />
+        </a>
+        <img src="https://img.shields.io/github/last-commit/ayanvanani07/DevStation?style=flat-square&color=111111&labelColor=0d1117&label=updated" alt="DevStation Last Commit" />
+        <img src="https://img.shields.io/github/stars/ayanvanani07/DevStation?style=flat-square&color=111111&labelColor=0d1117" alt="DevStation Stars" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>02. CKP Canteen Management System</h3>
+      <h3>02. FrameDrop — Universal Video Toolkit</h3>
+      <p>Web-based video downloading and media processing toolkit pairing a clean React interface with an asynchronous FastAPI processing backend.</p>
+      <p><b>Stack:</b> React.js · Vite · SCSS · Python · FastAPI · yt-dlp · FFmpeg</p>
+      <p>
+        <a href="https://frontend-khaki-kappa-18.vercel.app/">
+          <img src="https://img.shields.io/badge/Live-Application-1a7f37?style=flat-square&logo=vercel&logoColor=white" alt="FrameDrop Live" />
+        </a>
+        <img src="https://img.shields.io/badge/Source-Private_Repo-30363d?style=flat-square&logo=github&logoColor=white" alt="Private Repository" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03. ColorKit — Color Palette Utility</h3>
+      <p>Web-based color utility crafted for palette exploration, contrast checking, and rapid workflow copy actions for designers and developers.</p>
+      <p><b>Stack:</b> React.js · JavaScript · SCSS</p>
+      <p>
+        <a href="https://colorkit-eta.vercel.app/">
+          <img src="https://img.shields.io/badge/Live-Application-1a7f37?style=flat-square&logo=vercel&logoColor=white" alt="ColorKit Live" />
+        </a>
+        <img src="https://img.shields.io/badge/Source-Private_Repo-30363d?style=flat-square&logo=github&logoColor=white" alt="Private Repository" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04. BookNest — Online Bookstore</h3>
+      <p>Online bookstore application featuring user authentication, curated book collections, and membership-based pricing workflows.</p>
+      <p><b>Stack:</b> Angular · TypeScript · Firebase · SCSS</p>
+      <p>
+        <a href="https://github.com/ayanvanani07/booknest">
+          <img src="https://img.shields.io/badge/GitHub-Repository-111111?style=flat-square&logo=github&logoColor=white" alt="BookNest Repo" />
+        </a>
+        <img src="https://img.shields.io/github/last-commit/ayanvanani07/booknest?style=flat-square&color=111111&labelColor=0d1117&label=updated" alt="BookNest Last Commit" />
+        <img src="https://img.shields.io/github/stars/ayanvanani07/booknest?style=flat-square&color=111111&labelColor=0d1117" alt="BookNest Stars" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05. CKP Canteen Management System</h3>
       <p>Campus dining platform featuring digital wallet functionality, cart-based ordering, department delivery workflows, and admin management.</p>
-      <p><b>Tech:</b> HTML · CSS · JavaScript · PHP · MySQL · AJAX · Bootstrap 5</p>
+      <p><b>Stack:</b> HTML · CSS · JavaScript · PHP · MySQL · AJAX · Bootstrap 5</p>
       <p>
-        <a href="https://github.com/ayanvanani07/ckp-canteen-main">
-          <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="CKP Canteen Repo" />
-        </a>
-        <img src="https://img.shields.io/github/last-commit/ayanvanani07/ckp-canteen-main?style=flat-square&color=111111&labelColor=0d1117&label=updated" alt="CKP Canteen Last Commit" />
-        <img src="https://img.shields.io/github/stars/ayanvanani07/ckp-canteen-main?style=flat-square&color=111111&labelColor=0d1117" alt="CKP Canteen Stars" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03. BookNest — Online Bookstore</h3>
-      <p>An online bookstore concept featuring user authentication, curated book collections, and membership-based pricing.</p>
-      <p><b>Tech:</b> Angular · Firebase · TypeScript · SCSS</p>
-      <sub><i>(Add repo link here once public)</i></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04. Vermora ERP</h3>
-      <p>A modular enterprise resource planning application designed around centralized business workflows and role-based access.</p>
-      <p><b>Tech:</b> React.js · SCSS · MySQL</p>
-      <sub><i>(Add repo link here once public)</i></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>05. DateCalc — Date & Time Utility</h3>
-      <p>A modern date calculation utility featuring a minimalist interface and smooth, responsive user experience.</p>
-      <p><b>Tech:</b> React.js · JavaScript · SCSS</p>
-      <p>
-        <a href="https://github.com/ayanvanani07/dateCalc">
-          <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="DateCalc Repo" />
-        </a>
-        <img src="https://img.shields.io/github/last-commit/ayanvanani07/dateCalc?style=flat-square&color=111111&labelColor=0d1117&label=updated" alt="DateCalc Last Commit" />
-        <img src="https://img.shields.io/github/stars/ayanvanani07/dateCalc?style=flat-square&color=111111&labelColor=0d1117" alt="DateCalc Stars" />
+        <img src="https://img.shields.io/badge/Project-Campus_Platform-111111?style=flat-square" alt="Campus Platform" />
+        <img src="https://img.shields.io/badge/Source-Private_Repo-30363d?style=flat-square&logo=github&logoColor=white" alt="Private Repository" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>06. ColorKit — Color Utility</h3>
-      <p>A web-based color utility focused on palette exploration with a clean, practical interface for designers and developers.</p>
-      <p><b>Tech:</b> React.js · JavaScript · SCSS</p>
+      <h3>06. Vermora ERP</h3>
+      <p>Modular enterprise resource planning application designed around centralized business workflows, inventory tracking, and role-based access.</p>
+      <p><b>Stack:</b> React.js · SCSS · MySQL</p>
       <p>
-        <a href="https://github.com/ayanvanani07/colorkit">
-          <img src="https://img.shields.io/badge/View_Repository-111111?style=flat-square&logo=github&logoColor=white" alt="ColorKit Repo" />
-        </a>
-        <img src="https://img.shields.io/github/last-commit/ayanvanani07/colorkit?style=flat-square&color=111111&labelColor=0d1117&label=updated" alt="ColorKit Last Commit" />
-        <img src="https://img.shields.io/github/stars/ayanvanani07/colorkit?style=flat-square&color=111111&labelColor=0d1117" alt="ColorKit Stars" />
+        <img src="https://img.shields.io/badge/Project-Enterprise_App-111111?style=flat-square" alt="Enterprise App" />
+        <img src="https://img.shields.io/badge/Source-Private_Repo-30363d?style=flat-square&logo=github&logoColor=white" alt="Private Repository" />
       </p>
     </td>
   </tr>
@@ -129,71 +141,83 @@ I'm a Full-Stack Web Developer passionate about building functional, visually en
 
 ---
 
-## 💼 Professional Experience
+## 💼 Experience
 
 ### **Full-Stack Developer Intern** — RejoiceHub LLP
-*December 2025 – March 2026 (14 Weeks)*
+*December 2025 – March 2026 · 14 Weeks*
 
 - Contributed to the end-to-end development of a multi-vendor e-commerce platform.
 - Built and refined features across the **User Interface**, **Seller Dashboard**, and **Admin Panel**.
-- Handled frontend-to-backend integration, API communication, and database workflows.
+- Handled frontend-to-backend integration, REST API communication, and database workflows.
 
-**Stack:** `React.js` `Vite` `Tailwind CSS` `Node.js` `MongoDB` `Axios`
-
----
-
-## ⚡ Recent Activity
-
-<!-- ACTIVITY:START -->
-*Waiting for first automated sync...*
-<!-- ACTIVITY:END -->
+`React.js` `Vite` `Tailwind CSS` `Node.js` `MongoDB` `Axios`
 
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayanvanani07&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&rank_icon=github" alt="Ayan's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayanvanani07&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Top Languages" />
+  <a href="https://github.com/ayanvanani07">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/stats-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/stats-light.svg" />
+      <img alt="GitHub Overview" src=".github/assets/stats-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/ayanvanani07?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/languages-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset=".github/assets/languages-light.svg" />
+      <img alt="Top Languages" src=".github/assets/languages-dark.svg" width="49%" />
+    </picture>
+  </a>
 </div>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=ayanvanani07&theme=dark&hide_border=true&background=0D1117&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ayanvanani07&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/contributions-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/contributions-light.svg" />
+    <img alt="52-Week Contribution Activity" src=".github/assets/contributions-dark.svg" width="100%" />
+  </picture>
 </div>
 
 ---
 
-## 🔭 Currently Exploring
+## ⚡ Recent Activity
 
-- Advanced **React.js** architecture and performance optimization
-- Interactive 3D web experiences with **Three.js**
-- **GSAP** animation systems and scroll-based interactions
-- Scalable backend architecture & RESTful API development with **Python / Node.js**
+<!-- ACTIVITY:START -->
+- 🔨 Pushed **23 updates** to [**FOSTERHQ/foster-website**](https://github.com/FOSTERHQ/foster-website) (`main`) · *Dec 26*
+- ⭐ Starred [**FOSTERHQ/foster-website**](https://github.com/FOSTERHQ/foster-website) · *Dec 24*
+- ✨ Created branch `main` in [**FOSTERHQ/foster-website**](https://github.com/FOSTERHQ/foster-website) · *Dec 24*
+- 🔨 Pushed **24 updates** to [**ayanvanani07/DevStation**](https://github.com/ayanvanani07/DevStation) (`main`) · *Dec 24*
+- ⭐ Starred [**ayanvanani07/DevStation**](https://github.com/ayanvanani07/DevStation) · *Dec 22*
+- ⭐ Starred [**ayanvanani07/Calculator**](https://github.com/ayanvanani07/Calculator) · *Dec 21*
+
+<sub>Last updated automatically: 29 Dec 2026, 5:08 pm IST</sub>
+<!-- ACTIVITY:END -->
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to connecting with developers, collaborating on creative projects, and exploring full-stack web development opportunities.
+Always open to collaborating on creative web products, full-stack systems, and front-end engineering roles.
 
 <p align="center">
+  <a href="https://ayanvanani.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://github.com/ayanvanani07">
     <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/ayan-vanani-fullstack-developer">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:ayenvananid@gmail.com">
     <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 <div align="center">
-  <br />
   <p><i>"Building ideas into experiences, one line of code at a time."</i></p>
   <img src="https://komarev.com/ghpvc/?username=ayanvanani07&style=flat-square&color=111111&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>

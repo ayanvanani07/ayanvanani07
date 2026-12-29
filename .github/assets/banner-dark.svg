@@ -1,0 +1,18 @@
+<svg width="896" height="164" viewBox="0 0 896 164" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ayan Vanani — Full-Stack Developer · React.js · UI/UX Engineering · 3D Web">
+  <defs>
+    <pattern id="hero-dots-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d" opacity="0.45" />
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="895" height="163" rx="14" fill="#0d1117" stroke="#30363d" />
+  <rect x="1" y="1" width="894" height="162" rx="13.5" fill="url(#hero-dots-dark)" />
+  <rect x="28" y="22" width="186" height="24" rx="12" fill="#161b22" stroke="#21262d" />
+  <circle cx="42" cy="34" r="4" fill="#3fb950" />
+  <text x="53" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#8b949e">Surat, Gujarat, India</text>
+  <rect x="708" y="22" width="160" height="24" rx="12" fill="#161b22" stroke="#21262d" />
+  <text x="788" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#8b949e">ayanvanani.vercel.app</text>
+  <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.02em" fill="#f0f6fc">Ayan Vanani</text>
+  <text x="28" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#8b949e">Full-Stack Developer · React.js · UI/UX Engineering · 3D Web</text>
+  <line x1="28" y1="128" x2="868" y2="128" stroke="#21262d" />
+  <text x="28" y="147" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11.5" fill="#6e7681">React.js · TypeScript · Python · FastAPI · Node.js · Three.js · GSAP</text>
+</svg>
