@@ -12,7 +12,7 @@
   <g transform="translate(20, 66)">
     <rect width="400" height="10" rx="5" fill="#eaeef2" />
     <g clip-path="url(#lang-bar-clip-light)">
-      <rect x="0.00" y="0" width="218.69" height="10" fill="#3572A5" /><rect x="218.69" y="0" width="109.28" height="10" fill="#f1e05a" /><rect x="327.96" y="0" width="31.54" height="10" fill="#3178c6" /><rect x="359.50" y="0" width="22.84" height="10" fill="#663399" /><rect x="382.34" y="0" width="12.41" height="10" fill="#c6538c" /><rect x="394.75" y="0" width="5.25" height="10" fill="#8b949e" />
+      <rect x="0.00" y="0" width="224.67" height="10" fill="#3572A5" /><rect x="224.67" y="0" width="103.87" height="10" fill="#f1e05a" /><rect x="328.54" y="0" width="32.81" height="10" fill="#3178c6" /><rect x="361.35" y="0" width="21.82" height="10" fill="#663399" /><rect x="383.17" y="0" width="11.80" height="10" fill="#c6538c" /><rect x="394.97" y="0" width="5.03" height="10" fill="#8b949e" />
     </g>
   </g>
   
@@ -20,31 +20,31 @@
       <rect width="194" height="22" rx="6" fill="#f6f8fa" stroke="#e5e9ef" />
       <circle cx="13" cy="11" r="4.5" fill="#3572A5" />
       <text x="25" y="15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">Python</text>
-      <text x="184" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#59636e">54.7%</text>
+      <text x="184" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#59636e">56.2%</text>
     </g>
     <g transform="translate(224, 94)">
       <rect width="194" height="22" rx="6" fill="#f6f8fa" stroke="#e5e9ef" />
       <circle cx="13" cy="11" r="4.5" fill="#f1e05a" />
       <text x="25" y="15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">JavaScript</text>
-      <text x="184" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#59636e">27.3%</text>
+      <text x="184" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#59636e">26.0%</text>
     </g>
     <g transform="translate(20, 122)">
       <rect width="194" height="22" rx="6" fill="#f6f8fa" stroke="#e5e9ef" />
       <circle cx="13" cy="11" r="4.5" fill="#3178c6" />
       <text x="25" y="15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">TypeScript</text>
-      <text x="184" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#59636e">7.9%</text>
+      <text x="184" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#59636e">8.2%</text>
     </g>
     <g transform="translate(224, 122)">
       <rect width="194" height="22" rx="6" fill="#f6f8fa" stroke="#e5e9ef" />
       <circle cx="13" cy="11" r="4.5" fill="#663399" />
       <text x="25" y="15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">CSS</text>
-      <text x="184" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#59636e">5.7%</text>
+      <text x="184" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#59636e">5.5%</text>
     </g>
     <g transform="translate(20, 150)">
       <rect width="194" height="22" rx="6" fill="#f6f8fa" stroke="#e5e9ef" />
       <circle cx="13" cy="11" r="4.5" fill="#c6538c" />
       <text x="25" y="15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1f2328">SCSS</text>
-      <text x="184" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#59636e">3.1%</text>
+      <text x="184" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" font-size="11" fill="#59636e">2.9%</text>
     </g>
     <g transform="translate(224, 150)">
       <rect width="194" height="22" rx="6" fill="#f6f8fa" stroke="#e5e9ef" />
